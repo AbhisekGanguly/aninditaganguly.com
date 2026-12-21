@@ -2,7 +2,7 @@
 
 This is a static website. Run `python3 -m http.server 4180 --bind 127.0.0.1` from this folder and open [the homepage](http://127.0.0.1:4180/). Serving the files over HTTP allows the browser to load the shared SVG icons. The site has no build step.
 
-For hosting, copy the two HTML files, both JavaScript files, `style.css`, and the entire `assets/` directory to the web root.
+[The live website](https://abhisekganguly.github.io/aninditaganguly.com/) is published by GitHub Pages from the root of `main`. Pushing an update to that branch triggers a new deployment. If the public URL changes, update the absolute URLs in both HTML files.
 
 ## Adding a CV
 
